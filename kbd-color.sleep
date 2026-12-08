@@ -1,0 +1,3 @@
+#!/bin/sh
+# Re-apply the backlight color after suspend/hibernate.
+[ "$1" = post ] && [ -f /etc/kbd-color.conf ] && /usr/local/bin/kbd-color || true

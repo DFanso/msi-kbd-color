@@ -1,0 +1,3 @@
+# SteelSeries KLC keyboard on MSI laptops: let the logged-in user access it,
+# and re-apply the saved backlight color whenever the device appears (boot, resume, replug).
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="1038", ATTRS{idProduct}=="1122", TAG+="uaccess", TAG+="systemd", ENV{SYSTEMD_WANTS}+="kbd-color.service"

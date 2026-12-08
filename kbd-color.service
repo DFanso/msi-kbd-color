@@ -1,0 +1,10 @@
+[Unit]
+Description=Apply saved SteelSeries keyboard backlight color
+ConditionPathExists=/etc/kbd-color.conf
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/kbd-color
+
+[Install]
+WantedBy=multi-user.target

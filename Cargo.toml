@@ -1,0 +1,11 @@
+[package]
+name = "kbd-color"
+version = "0.1.0"
+edition = "2021"
+description = "Backlight colors and firmware animations for SteelSeries KLC keyboards (1038:1122) on MSI laptops"
+license = "MIT"
+repository = "https://github.com/DFanso/msi-kbd-color"
+
+[profile.release]
+strip = true
+lto = true
